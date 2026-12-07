@@ -1,18 +1,22 @@
 // ========================
 // PAGINA DETTAGLIO OPERA
-// Legge l'id dall'indirizzo (opera.html?id=1) e mostra l'opera corrispondente
-// t e campoOpera arrivano da lingua.js
+// Legge l'opera dall'indirizzo (opera.html?opera=vaso-1) e la mostra
+// t, campoOpera, slugOpera e percorsoFoto arrivano da lingua.js
 // ========================
 
 let operaCorrente = null; // riusata quando cambia la lingua
 
 async function caricaOpera() {
-  const id = Number(new URLSearchParams(window.location.search).get("id"));
+  const parametri = new URLSearchParams(window.location.search);
+  const slug = parametri.get("opera");
+  const vecchioId = Number(parametri.get("id")); // vecchi link opera.html?id=1
 
   try {
     const response = await fetch("ceramiche.json");
     const dati = await response.json();
-    operaCorrente = dati.opere.find((o) => o.id === id) || null;
+    operaCorrente = slug
+      ? dati.opere.find((o) => slugOpera(o) === slug) || null
+      : dati.opere[vecchioId - 1] || null;
 
     if (!operaCorrente) {
       document.querySelector(".dettaglio-foto").style.display = "none";
@@ -53,7 +57,7 @@ function mostraTesti() {
 function mostraFoto(opera) {
   const principale = document.getElementById("foto-principale");
   const contenitore = document.getElementById("miniature");
-  const immagini = (opera.immagini || []).map((src) => encodeURI(src));
+  const immagini = (opera.immagini || []).map(percorsoFoto);
 
   if (!immagini.length) return;
 

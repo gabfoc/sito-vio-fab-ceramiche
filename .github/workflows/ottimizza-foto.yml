@@ -1,0 +1,48 @@
+# Riduce automaticamente le foto caricate in img/opere/ (es. da Pages CMS):
+# le foto originali della fotocamera pesano molti MB e renderebbero il sito lento.
+# Lo script è in .github/scripts/ottimizza_foto.py
+
+name: Ottimizza foto delle opere
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "img/opere/**"
+  workflow_dispatch: # permette di avviarlo a mano dalla scheda "Actions"
+
+permissions:
+  contents: write # serve per salvare le foto ridotte nel repository
+
+concurrency:
+  group: ottimizza-foto
+  cancel-in-progress: false
+
+jobs:
+  ottimizza:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Installa Pillow
+        run: pip install --quiet pillow
+
+      - name: Riduci le foto troppo grandi
+        run: python .github/scripts/ottimizza_foto.py img/opere
+
+      - name: Salva le foto ridotte
+        run: |
+          if git diff --quiet; then
+            echo "Nessuna foto da ridurre."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          git add img/opere
+          git commit -m "Ottimizza foto delle opere per il web"
+          git pull --rebase
+          git push

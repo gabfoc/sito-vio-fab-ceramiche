@@ -95,6 +95,29 @@ function campoOpera(opera, campo) {
   return opera[campo];
 }
 
+// ========================
+// FUNZIONI COMUNI PER LE OPERE (usate da main.js e opera.js)
+// ========================
+
+// Identificativo dell'opera nell'indirizzo, ricavato dal titolo italiano:
+// "Vaso della Sera" → "vaso-della-sera"  (opera.html?opera=vaso-della-sera)
+function slugOpera(opera) {
+  return String(opera.titolo || "")
+    .normalize("NFD")
+    .replace(/[̀-ͯ]/g, "") // toglie gli accenti
+    .toLowerCase()
+    .replace(/[^a-z0-9]+/g, "-")
+    .replace(/^-+|-+$/g, "");
+}
+
+// Percorso di una foto utilizzabile nella pagina.
+// Pages CMS salva i percorsi come "/img/opere/foto.jpg": togliamo la "/"
+// iniziale così funzionano anche quando il sito è in una sottocartella
+// (es. gabfoc.github.io/sito-vio-fab-ceramiche/).
+function percorsoFoto(src) {
+  return encodeURI(String(src || "").replace(/^\/+/, ""));
+}
+
 function applicaTraduzioni() {
   const lingua = linguaCorrente();
   document.documentElement.lang = lingua;

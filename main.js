@@ -57,11 +57,11 @@ function disegnaGalleria() {
     // Ogni card è un link alla pagina di dettaglio dell'opera
     const card = document.createElement("a");
     card.classList.add("card");
-    card.href = `opera.html?id=${opera.id}`;
+    card.href = `opera.html?opera=${slugOpera(opera)}`;
 
     // La prima foto dell'elenco fa da copertina
     const copertina = opera.immagini && opera.immagini.length
-      ? encodeURI(opera.immagini[0])
+      ? percorsoFoto(opera.immagini[0])
       : "";
 
     // Etichetta solo per le opere segnate "disponibile": false nel JSON

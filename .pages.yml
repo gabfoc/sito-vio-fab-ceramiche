@@ -1,0 +1,86 @@
+# Configurazione di Pages CMS (https://app.pagescms.org)
+# Descrive quali file Viola può modificare dal pannello e con quali campi.
+# Documentazione: https://pagescms.org/docs/configuration/
+
+media:
+  - name: foto
+    label: Foto delle opere
+    input: img/opere
+    output: /img/opere
+    extensions: [jpg, jpeg, png, webp]
+    rename: safe # nomi senza spazi né caratteri strani
+    maxsize: 40MB
+
+settings:
+  content:
+    merge: true # non perdere eventuali campi del JSON non descritti qui
+
+content:
+  - name: ceramiche
+    label: Opere
+    type: file
+    path: ceramiche.json
+    format: json
+    fields:
+      - name: opere
+        label: Opere
+        description: L'ordine qui è lo stesso del sito. Trascina per riordinare.
+        type: object
+        list:
+          collapsible:
+            collapsed: true
+            summary: "{index}. {titolo}"
+        fields:
+          - name: titolo
+            label: Titolo
+            description: Deve essere diverso da quello delle altre opere (serve anche per l'indirizzo della pagina).
+            type: string
+            required: true
+
+          - name: disponibile
+            label: Disponibile
+            description: Togli la spunta quando l'opera è venduta. Comparirà l'etichetta "Non disponibile".
+            type: boolean
+            default: true
+
+          - name: materiale
+            label: Materiale
+            type: string
+
+          - name: prezzo
+            label: Prezzo
+            description: 'Testo libero, es. "85 €" oppure "Prezzo su richiesta".'
+            type: string
+
+          - name: descrizione
+            label: Descrizione
+            type: text
+
+          - name: immagini
+            label: Foto
+            description: La prima foto è la copertina. Si possono caricare direttamente dalla fotocamera o dal telefono, vengono ridotte in automatico.
+            type: image
+            required: true
+            options:
+              media: foto
+              multiple:
+                max: 12
+              unique: true
+
+          - name: en
+            label: Testi in inglese
+            description: Facoltativi. Se un campo è vuoto, il sito in inglese mostra il testo italiano.
+            type: object
+            fields:
+              - name: titolo
+                label: Titolo (inglese)
+                type: string
+              - name: materiale
+                label: Materiale (inglese)
+                type: string
+              - name: prezzo
+                label: Prezzo (inglese)
+                type: string
+              - name: descrizione
+                label: Descrizione (inglese)
+                type: text
