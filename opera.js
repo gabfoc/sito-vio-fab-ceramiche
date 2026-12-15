@@ -36,6 +36,10 @@ function mostraTesti() {
 
   if (!operaCorrente) {
     titoloEl.textContent = t("opera.nonTrovata");
+    // Pagina di un'opera inesistente o tolta: Google non deve mostrarla
+    if (!document.querySelector('meta[name="robots"]')) {
+      document.head.insertAdjacentHTML("beforeend", '<meta name="robots" content="noindex" />');
+    }
     return;
   }
 
@@ -46,11 +50,37 @@ function mostraTesti() {
   document.getElementById("opera-descrizione").textContent = campoOpera(operaCorrente, "descrizione") || "";
   document.getElementById("opera-prezzo").textContent = campoOpera(operaCorrente, "prezzo") || "";
 
+  aggiornaMetaGoogle(titolo);
+
   // Testi alternativi delle foto
   document.getElementById("foto-principale").alt = titolo;
   document.querySelectorAll("#miniature img").forEach((mini, i) => {
     mini.alt = `${titolo} — ${t("opera.foto")} ${i + 1}`;
   });
+}
+
+// Descrizione e indirizzo "ufficiale" della pagina per Google:
+// ogni opera ha la sua descrizione (le prime ~155 lettere del testo)
+// e un unico indirizzo, anche se ci si arriva da un vecchio link ?id=
+function aggiornaMetaGoogle(titolo) {
+  const testo = [campoOpera(operaCorrente, "materiale"), campoOpera(operaCorrente, "descrizione")]
+    .filter(Boolean)
+    .join(". ")
+    .replace(/\s+/g, " ")
+    .trim();
+  const descrizione = testo.length > 155 ? `${testo.slice(0, 152).replace(/\s+\S*$/, "")}…` : testo;
+  const indirizzo = `https://violafabianiceramiche.com/opera.html?opera=${slugOpera(operaCorrente)}`;
+
+  const imposta = (selettore, attributo, valore) => {
+    const el = document.querySelector(selettore);
+    if (el && valore) el.setAttribute(attributo, valore);
+  };
+  imposta('meta[name="description"]', "content", descrizione);
+  imposta('meta[property="og:description"]', "content", descrizione);
+  imposta('meta[property="og:title"]', "content", document.title);
+  imposta('link[rel="canonical"]', "href", indirizzo);
+  const foto = (operaCorrente.immagini || [])[0];
+  if (foto) imposta('meta[property="og:image"]', "content", new URL(percorsoFoto(foto), indirizzo).href);
 }
 
 // Foto grande + miniature cliccabili per cambiarla
