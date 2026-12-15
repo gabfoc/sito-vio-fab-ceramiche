@@ -218,6 +218,40 @@ section h2 {
   text-align: left; /* testo lungo: allineato a sinistra si legge meglio */
 }
 
+/* Dal terzo paragrafo: si vedono le prime righe che sfumano,
+   il resto compare con "Leggi tutto". La classe "comprimibile"
+   la aggiunge main.js, così senza JavaScript il testo resta tutto visibile. */
+.chi-sono-altro.comprimibile {
+  overflow: hidden;
+  transition: max-height 0.6s ease;
+}
+
+.chi-sono-altro.comprimibile:not(.aperto) {
+  max-height: 6rem; /* circa tre righe */
+  -webkit-mask-image: linear-gradient(to bottom, #000 0%, transparent 100%);
+  mask-image: linear-gradient(to bottom, #000 0%, transparent 100%);
+}
+
+.leggi-tutto {
+  display: block;
+  margin: 0.5rem 0 0 auto; /* in basso a destra */
+  background: none;
+  border: none;
+  border-bottom: 1px solid currentColor;
+  padding: 0.2rem 0;
+  color: var(--colore-accento);
+  font-family: var(--font-testo);
+  font-size: 0.8rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: opacity 0.2s;
+}
+
+.leggi-tutto:hover {
+  opacity: 0.7;
+}
+
 /* ========================
    GALLERIA
 ======================== */

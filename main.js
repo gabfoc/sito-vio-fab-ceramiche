@@ -171,10 +171,53 @@ function gestisciModuloContatti() {
 }
 
 // ========================
+// CHI SONO — "LEGGI TUTTO"
+// Dal terzo paragrafo il testo è compresso e sfumato; il pulsante
+// lo apre (e lo richiude). Il testo del pulsante si traduce da solo
+// perché cambiamo la sua chiave data-i18n.
+// ========================
+
+function gestisciLeggiTutto() {
+  const altro = document.getElementById("chi-sono-altro");
+  const pulsante = document.querySelector(".leggi-tutto");
+  if (!altro || !pulsante) return;
+
+  altro.classList.add("comprimibile");
+  pulsante.hidden = false;
+
+  function imposta(aperto) {
+    // Per l'animazione serve l'altezza reale del testo, anche in chiusura
+    altro.style.maxHeight = `${altro.scrollHeight}px`;
+    if (!aperto) {
+      altro.offsetHeight; // fa registrare al browser l'altezza di partenza
+      altro.style.maxHeight = "";
+    }
+    altro.classList.toggle("aperto", aperto);
+    pulsante.setAttribute("aria-expanded", aperto);
+    pulsante.dataset.i18n = aperto ? "chiSono.riduci" : "chiSono.leggiTutto";
+    pulsante.textContent = t(pulsante.dataset.i18n);
+  }
+
+  pulsante.addEventListener("click", () => {
+    const apri = !altro.classList.contains("aperto");
+    imposta(apri);
+    // Richiudendo, riporta la vista all'inizio della sezione
+    if (!apri) document.getElementById("chi-sono").scrollIntoView({ behavior: "smooth" });
+  });
+
+  // Ad animazione finita, se aperto, niente limite di altezza
+  // (così il testo non viene tagliato se cambia la lingua o la larghezza)
+  altro.addEventListener("transitionend", () => {
+    if (altro.classList.contains("aperto")) altro.style.maxHeight = "none";
+  });
+}
+
+// ========================
 // AVVIO
 // ========================
 
 document.addEventListener("DOMContentLoaded", () => {
+  gestisciLeggiTutto();
   caricaGalleria();
   evidenziaNavAttiva();
   gestisciModuloContatti();

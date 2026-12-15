@@ -36,6 +36,9 @@ const TRADUZIONI = {
     "chiSono.p8":
       "I nomi che scelgo per le mie opere non sono casuali. Ognuna porta il nome di una persona che ha accompagnato, sostenuto o contribuito al mio percorso, rendendo possibile la realizzazione di quello che per me era un sogno: fare ceramica. Dare alle mie opere questi nomi è anche un piccolo modo per ringraziare tutte le persone che mi hanno aiutata e che, in modi diversi, hanno fatto parte di questo percorso.",
 
+    "chiSono.leggiTutto": "Leggi tutto",
+    "chiSono.riduci": "Riduci",
+
     "opere.titolo": "Opere",
     "opere.nonDisponibile": "Non disponibile",
 
@@ -82,6 +85,9 @@ const TRADUZIONI = {
       "Choosing to devote myself to ceramics was a way to stand apart in a society that seems ever more focused on speed, efficiency and appearance, rather than on what lies behind things: the work, the care, the history and the meaning. For me, ceramics is a way to slow down, to give value to time and to the attention devoted to every single piece. In an age when everything seems to rush by too fast, I chose to stop, to put my heart into what I do and to let my creations speak for me.",
     "chiSono.p8":
       "The names I choose for my works are not random. Each one bears the name of a person who has accompanied, supported or contributed to my journey, making possible what was a dream for me: making ceramics. Giving my works these names is also a small way of thanking all the people who have helped me and who, in different ways, have been part of this journey.",
+
+    "chiSono.leggiTutto": "Read more",
+    "chiSono.riduci": "Show less",
 
     "opere.titolo": "Works",
     "opere.nonDisponibile": "Not available",
