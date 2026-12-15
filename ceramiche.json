@@ -15,7 +15,7 @@
     },
     {
       "titolo": "Vaso etrusco ",
-      "disponibile": true,
+      "disponibile": false,
       "materiale": "Maiolica",
       "prezzo": "80€ ",
       "descrizione": "vaso realizzato al tornio e\ndecorato.",
