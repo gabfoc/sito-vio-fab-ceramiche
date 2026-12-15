@@ -12,6 +12,19 @@
         "/img/opere/dsc02263.jpg"
       ],
       "en": {}
+    },
+    {
+      "titolo": "Vaso etrusco ",
+      "disponibile": true,
+      "materiale": "Maiolica",
+      "prezzo": "80€ ",
+      "descrizione": "vaso realizzato al tornio e\ndecorato.",
+      "immagini": [
+        "/img/opere/dsc02151.jpg",
+        "/img/opere/dsc02161.jpg",
+        "/img/opere/dsc02164.jpg"
+      ],
+      "en": {}
     }
   ]
 }
