@@ -85,11 +85,18 @@
           <p><span data-i18n="contatti.telefono">Telefono:</span> <a href="tel:+393792584190">+39 379 258 4190</a></p>
         </div>
 
-        <form id="contact-form" action="https://formspree.io/f/XXXXXXXX" method="POST">
-          <input type="text" name="name" placeholder="Il tuo nome" data-i18n-placeholder="form.nome" required />
-          <input type="email" name="email" placeholder="La tua email" data-i18n-placeholder="form.email" required />
+        <!-- Modulo di contatto: i messaggi arrivano via email tramite Formspree.
+             Per cambiare destinatario si cambia il codice del modulo nell'indirizzo
+             qui sotto (https://formspree.io/f/<codice>). L'invio è gestito da main.js. -->
+        <form id="contact-form" action="https://formspree.io/f/mgayyjzq" method="POST">
+          <input type="hidden" name="_subject" value="Nuovo messaggio dal sito Viola Fabiani Ceramiche" />
+          <!-- Campo trappola per lo spam: invisibile alle persone, i bot lo compilano -->
+          <input type="text" name="_gotcha" class="campo-trappola" tabindex="-1" autocomplete="off" aria-hidden="true" />
+          <input type="text" name="name" placeholder="Il tuo nome" data-i18n-placeholder="form.nome" autocomplete="name" required />
+          <input type="email" name="email" placeholder="La tua email" data-i18n-placeholder="form.email" autocomplete="email" required />
           <textarea name="message" placeholder="Il tuo messaggio" data-i18n-placeholder="form.messaggio" rows="5" required></textarea>
           <button type="submit" data-i18n="form.invia">Invia</button>
+          <p id="form-esito" class="form-esito" role="status" aria-live="polite"></p>
         </form>
 
       </div>

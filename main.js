@@ -110,12 +110,63 @@ function evidenziaNavAttiva() {
 }
 
 // ========================
+// MODULO DI CONTATTO
+// Invia il messaggio a Formspree senza lasciare la pagina e mostra
+// l'esito sotto il pulsante. Se JavaScript non funziona, il modulo
+// viene comunque inviato in modo classico (pagina di conferma di Formspree).
+// ========================
+
+function gestisciModuloContatti() {
+  const modulo = document.getElementById("contact-form");
+  if (!modulo) return;
+
+  const pulsante = modulo.querySelector('button[type="submit"]');
+  const esito = document.getElementById("form-esito");
+
+  function mostraEsito(chiave, tipo) {
+    esito.textContent = chiave ? t(chiave) : "";
+    esito.dataset.chiave = chiave || "";
+    esito.className = `form-esito ${tipo || ""}`;
+  }
+
+  modulo.addEventListener("submit", async (evento) => {
+    evento.preventDefault();
+    pulsante.disabled = true;
+    pulsante.textContent = t("form.invio");
+    mostraEsito("");
+
+    try {
+      const risposta = await fetch(modulo.action, {
+        method: "POST",
+        body: new FormData(modulo),
+        headers: { Accept: "application/json" },
+      });
+      if (!risposta.ok) throw new Error(`Formspree ha risposto ${risposta.status}`);
+      modulo.reset();
+      mostraEsito("form.ok", "ok");
+    } catch (errore) {
+      console.error("Errore nell'invio del modulo:", errore);
+      mostraEsito("form.errore", "errore");
+    } finally {
+      pulsante.disabled = false;
+      pulsante.textContent = t("form.invia");
+    }
+  });
+
+  // Se si cambia lingua, traduce anche l'eventuale messaggio di esito
+  document.addEventListener("linguacambiata", () => {
+    if (esito.dataset.chiave) esito.textContent = t(esito.dataset.chiave);
+  });
+}
+
+// ========================
 // AVVIO
 // ========================
 
 document.addEventListener("DOMContentLoaded", () => {
   caricaGalleria();
   evidenziaNavAttiva();
+  gestisciModuloContatti();
 });
 
 document.addEventListener("linguacambiata", disegnaGalleria);

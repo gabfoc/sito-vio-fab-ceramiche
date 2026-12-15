@@ -482,6 +482,38 @@ section h2 {
   opacity: 0.85;
 }
 
+#contact-form button:disabled {
+  opacity: 0.6;
+  cursor: wait;
+}
+
+/* Campo trappola per lo spam: nascosto alle persone */
+.campo-trappola {
+  position: absolute;
+  left: -10000px;
+  width: 1px;
+  height: 1px;
+  opacity: 0;
+}
+
+/* Messaggio dopo l'invio */
+.form-esito {
+  font-size: 0.9rem;
+  line-height: 1.6;
+}
+
+.form-esito:empty {
+  display: none;
+}
+
+.form-esito.ok {
+  color: #3f6b3a;
+}
+
+.form-esito.errore {
+  color: #a33a2a;
+}
+
 /* ========================
    FOOTER
 ======================== */

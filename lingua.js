@@ -33,6 +33,9 @@ const TRADUZIONI = {
     "form.email": "La tua email",
     "form.messaggio": "Il tuo messaggio",
     "form.invia": "Invia",
+    "form.invio": "Invio in corso…",
+    "form.ok": "Grazie! Il messaggio è stato inviato, ti risponderò al più presto.",
+    "form.errore": "Non è stato possibile inviare il messaggio. Riprova oppure scrivimi direttamente via email.",
 
     "footer.diritti": "© 2026 Viola Fabiani — tutti i diritti riservati",
 
@@ -65,6 +68,9 @@ const TRADUZIONI = {
     "form.email": "Your email",
     "form.messaggio": "Your message",
     "form.invia": "Send",
+    "form.invio": "Sending…",
+    "form.ok": "Thank you! Your message has been sent, I'll get back to you soon.",
+    "form.errore": "Your message could not be sent. Please try again or email me directly.",
 
     "footer.diritti": "© 2026 Viola Fabiani — all rights reserved",
 
