@@ -173,14 +173,6 @@ nav ul a:hover {
   font-family: var(--font-firma);
   font-size: clamp(3rem, 8vw, 6.5rem);
   font-weight: 400;
-  margin-bottom: 1rem;
-}
-
-.hero-content p {
-  font-size: 0.95rem;
-  letter-spacing: 0.15em;
-  text-transform: uppercase;
-  color: var(--colore-accento);
 }
 
 /* ========================
@@ -635,12 +627,6 @@ footer {
 
   .hero-content h1 {
     line-height: 1.2;
-  }
-
-  .hero-content p {
-    font-size: 0.78rem;
-    letter-spacing: 0.12em;
-    line-height: 1.7;
   }
 
   /* --- Sezioni --- */

@@ -16,8 +16,6 @@ const TRADUZIONI = {
     "nav.opere": "Opere",
     "nav.contatti": "Contatti",
 
-    "hero.sottotitolo": "Ceramiche artigianali realizzate a mano",
-
     "chiSono.titolo": "Chi sono",
     "chiSono.p1":
       "Mi chiamo Viola Fabiani e sono una ceramista. Attraverso la lavorazione dell’argilla al tornio ho trovato un modo di esprimere la mia creatività, dando forma a un percorso fatto di ricerca, sperimentazione e manualità.",
@@ -65,8 +63,6 @@ const TRADUZIONI = {
     "nav.chiSono": "About",
     "nav.opere": "Works",
     "nav.contatti": "Contact",
-
-    "hero.sottotitolo": "Handmade artisan ceramics",
 
     "chiSono.titolo": "About me",
     "chiSono.p1":
