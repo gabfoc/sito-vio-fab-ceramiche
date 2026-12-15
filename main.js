@@ -39,9 +39,20 @@ async function caricaGalleria() {
     const dati = await response.json();
     opere = dati.opere;
     disegnaGalleria();
+    tornaASezioneIndirizzo();
   } catch (errore) {
     console.error("Errore nel caricamento delle opere:", errore);
   }
+}
+
+// Arrivando da un link come index.html#contatti (es. "Per info contattami"
+// nella pagina dell'opera) il browser salta alla sezione subito, ma poi le
+// card delle opere caricate qui sopra spingono la sezione più in basso.
+// Una volta disegnata la galleria riportiamo la vista sulla sezione giusta.
+function tornaASezioneIndirizzo() {
+  if (!location.hash) return;
+  const sezione = document.getElementById(decodeURIComponent(location.hash.slice(1)));
+  if (sezione) sezione.scrollIntoView({ behavior: "instant", block: "start" });
 }
 
 // Crea le card nella lingua corrente (t e campoOpera arrivano da lingua.js)

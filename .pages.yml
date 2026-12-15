@@ -9,7 +9,8 @@ media:
     output: /img/opere
     extensions: [jpg, jpeg, png, webp]
     rename: safe # nomi senza spazi né caratteri strani
-    maxsize: 40MB
+    # Pages CMS (app.pagescms.org) non accetta comunque file oltre 20 MB
+    maxsize: 20MB
 
 settings:
   content:

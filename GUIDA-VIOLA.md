@@ -39,4 +39,5 @@ Ogni salvataggio viene registrato, quindi qualsiasi modifica si può annullare. 
 
 - Sfondo semplice e luce naturale, come le foto già presenti.
 - Meglio in verticale: nell'anteprima si vede un riquadro verticale.
+- Ogni foto può pesare al massimo **20 MB** (limite del pannello). Le foto del telefono vanno sempre bene; se una foto della fotocamera è più pesante, esportala più piccola (es. dall'app Foto: **File → Esporta**, dimensione "Grande") prima di caricarla.
 - Se il telefono salva le foto in formato HEIC, sull'iPhone scegli **Impostazioni → Fotocamera → Formati → Più compatibile** (oppure caricale dal computer in JPG).
