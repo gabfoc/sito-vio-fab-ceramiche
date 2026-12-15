@@ -34,6 +34,17 @@
         "prezzo": "Price to be defined",
         "descrizione": "Wheel-thrown lidded jar with a soft, rounded body. The terracotta is veiled with a pale finish that brings out its texture and the marks of the making process."
       }
+    },
+    {
+      "titolo": "Lampada \"Camilla\"",
+      "disponibile": true,
+      "materiale": "Terracotta",
+      "prezzo": "150€",
+      "descrizione": "Lampada realizzata interamente al tornio in terracotta, completa di componenti elettriche e paralume.",
+      "immagini": [
+        "/img/opere/dsc02144.jpg"
+      ],
+      "en": {}
     }
   ]
 }
