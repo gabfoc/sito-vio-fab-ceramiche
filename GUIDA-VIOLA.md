@@ -39,5 +39,14 @@ Ogni salvataggio viene registrato, quindi qualsiasi modifica si può annullare. 
 
 - Sfondo semplice e luce naturale, come le foto già presenti.
 - Meglio in verticale: nell'anteprima si vede un riquadro verticale.
-- Ogni foto può pesare al massimo **20 MB** (limite del pannello). Le foto del telefono vanno sempre bene; se una foto della fotocamera è più pesante, esportala più piccola (es. dall'app Foto: **File → Esporta**, dimensione "Grande") prima di caricarla.
+- Ogni foto può pesare al massimo **20 MB** (limite del pannello). Sotto questo limite carica pure la foto così com'è: il sito la riduce in automatico. Se è più pesante, vedi la sezione qui sotto.
 - Se il telefono salva le foto in formato HEIC, sull'iPhone scegli **Impostazioni → Fotocamera → Formati → Più compatibile** (oppure caricale dal computer in JPG).
+
+## Rimpicciolire le foto troppo pesanti
+
+Le foto del telefono pesano quasi sempre 2–5 MB e vanno bene così. Di solito supera i 20 MB solo una foto della fotocamera. Il sito mostra le foto al massimo a 2000 pixel, quindi rimpicciolirle non fa perdere qualità visibile.
+
+- **Alla fonte, sulla fotocamera (la soluzione più comoda)**: nel menu della fotocamera imposta **Dimensioni immagine** su **M** (media) e **Qualità JPEG** su **Fine** invece di "Extra fine", e scatta in JPEG, non in RAW. Le foto escono intorno ai 5–8 MB e si caricano direttamente.
+- **Sul Mac, con Anteprima**: apri la foto, **Strumenti → Regola dimensioni**, larghezza **3000** pixel (lascia "Ridimensiona proporzionalmente"), poi **Archivio → Salva**. Si possono aprire più foto insieme in Anteprima, selezionarle tutte nella barra laterale e ridimensionarle in un colpo.
+- **Sul Mac, con l'app Foto**: seleziona le foto, **Archivio → Esporta → Esporta foto**, tipo **JPEG**, dimensioni **Grande**.
+- **Da qualsiasi dispositivo**: apri **squoosh.app** nel browser, trascina la foto, imposta *Resize* a larghezza 3000 e scarica il risultato. La foto resta sul tuo dispositivo, non viene caricata su nessun sito.
