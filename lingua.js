@@ -20,9 +20,21 @@ const TRADUZIONI = {
 
     "chiSono.titolo": "Chi sono",
     "chiSono.p1":
-      "Sono Viola Fabiani e lavoro la ceramica a mano nel mio laboratorio. Ogni pezzo nasce al tornio o modellato a mano, poi viene smaltato e cotto in piccole serie: per questo non esistono due oggetti identici.",
+      "Mi chiamo Viola Fabiani e sono una ceramista. Attraverso la lavorazione dell’argilla al tornio ho trovato un modo di esprimere la mia creatività, dando forma a un percorso fatto di ricerca, sperimentazione e manualità.",
     "chiSono.p2":
-      "Realizzo soprattutto oggetti d'uso quotidiano — tazze, ciotole, piatti e vasi — con forme semplici e smalti dai toni naturali, pensati per durare e per essere usati ogni giorno.",
+      "Il mio percorso artistico ha avuto inizio nel campo del videomaking, una formazione che nel tempo ha lasciato spazio a un’esigenza diversa: quella di lavorare direttamente con la materia, attraverso le mani e il corpo.",
+    "chiSono.p3":
+      "Questo desiderio mi ha portata a trasferirmi a Faenza, dove ho intrapreso un percorso di formazione in ambito ceramico, approfondendo le tecniche di lavorazione dell’argilla, in particolare al tornio.",
+    "chiSono.p4":
+      "Successivamente ho lavorato presso un laboratorio specializzato nel restauro della ceramica, dove ho maturato esperienza nel restauro conservativo e mimetico di manufatti antichi e contemporanei.",
+    "chiSono.p5":
+      "La mia ricerca parte dalla forma: attraverso il tornio studio volumi, proporzioni ed equilibrio, cercando un dialogo tra essenzialità e carattere. La definizione della forma rappresenta il primo momento del mio processo creativo, mentre il colore e gli smalti intervengono successivamente, come strumenti per valorizzare la superficie e completare l’identità di ogni pezzo.",
+    "chiSono.p6":
+      "Le mie opere sono realizzate prevalentemente in maiolica, attraverso tecniche di lavorazione e decorazione a bassa temperatura.",
+    "chiSono.p7":
+      "Decidere di dedicarmi alla ceramica è stato un modo per distinguermi in una società che sembra sempre più focalizzata sulla velocità, sull’efficienza e sull’apparenza, piuttosto che su ciò che sta dietro le cose: il lavoro, la cura, la storia e il significato. Per me, la ceramica è un modo per rallentare, per dare valore al tempo e all’attenzione dedicata a ogni singolo pezzo. In un’epoca in cui tutto sembra scorrere troppo in fretta, io ho scelto di fermarmi, di mettere il cuore in quello che faccio e di lasciare che le mie creazioni parlassero al posto mio.",
+    "chiSono.p8":
+      "I nomi che scelgo per le mie opere non sono casuali. Ognuna porta il nome di una persona che ha accompagnato, sostenuto o contribuito al mio percorso, rendendo possibile la realizzazione di quello che per me era un sogno: fare ceramica. Dare alle mie opere questi nomi è anche un piccolo modo per ringraziare tutte le persone che mi hanno aiutata e che, in modi diversi, hanno fatto parte di questo percorso.",
 
     "opere.titolo": "Opere",
     "opere.nonDisponibile": "Non disponibile",
@@ -55,9 +67,21 @@ const TRADUZIONI = {
 
     "chiSono.titolo": "About me",
     "chiSono.p1":
-      "I'm Viola Fabiani and I make ceramics by hand in my studio. Every piece is thrown on the wheel or hand-built, then glazed and fired in small batches: that's why no two pieces are ever the same.",
+      "My name is Viola Fabiani and I am a ceramicist. Working clay on the potter’s wheel, I found a way to express my creativity, shaping a path made of research, experimentation and craftsmanship.",
     "chiSono.p2":
-      "I mainly make everyday objects — mugs, bowls, plates and vases — with simple shapes and natural-toned glazes, designed to last and to be used every day.",
+      "My artistic journey began in videomaking, a background that over time gave way to a different need: to work directly with the material, through my hands and my body.",
+    "chiSono.p3":
+      "This desire led me to move to Faenza, where I trained in ceramics, deepening my knowledge of clay-working techniques, especially on the wheel.",
+    "chiSono.p4":
+      "I then worked in a workshop specialising in ceramic restoration, where I gained experience in the conservative and mimetic restoration of antique and contemporary pieces.",
+    "chiSono.p5":
+      "My research starts from form: on the wheel I study volume, proportion and balance, seeking a dialogue between essentiality and character. Defining the form is the first moment of my creative process, while colour and glazes come later, as tools to enhance the surface and complete the identity of each piece.",
+    "chiSono.p6":
+      "My works are made mainly in majolica, using low-temperature shaping and decoration techniques.",
+    "chiSono.p7":
+      "Choosing to devote myself to ceramics was a way to stand apart in a society that seems ever more focused on speed, efficiency and appearance, rather than on what lies behind things: the work, the care, the history and the meaning. For me, ceramics is a way to slow down, to give value to time and to the attention devoted to every single piece. In an age when everything seems to rush by too fast, I chose to stop, to put my heart into what I do and to let my creations speak for me.",
+    "chiSono.p8":
+      "The names I choose for my works are not random. Each one bears the name of a person who has accompanied, supported or contributed to my journey, making possible what was a dream for me: making ceramics. Giving my works these names is also a small way of thanking all the people who have helped me and who, in different ways, have been part of this journey.",
 
     "opere.titolo": "Works",
     "opere.nonDisponibile": "Not available",
