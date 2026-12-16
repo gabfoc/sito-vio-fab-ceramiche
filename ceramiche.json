@@ -25,6 +25,18 @@
         "/img/opere/dsc02164.jpg"
       ],
       "en": {}
+    },
+    {
+      "titolo": "Lampada “Federica”",
+      "disponibile": true,
+      "materiale": "Maiolica",
+      "prezzo": "150 €",
+      "descrizione": "Lampada realizzata al tornio in maiolica e poi smaltata, completa di componenti elettriche e paralume. ",
+      "immagini": [
+        "/img/opere/dsc02146.jpg",
+        "/img/opere/dsc02147.jpg"
+      ],
+      "en": {}
     }
   ]
 }
