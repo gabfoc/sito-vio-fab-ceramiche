@@ -4,7 +4,7 @@
       "titolo": "Lampada \"Camilla\"",
       "disponibile": true,
       "materiale": "Terracotta",
-      "prezzo": "150€",
+      "prezzo": "140€",
       "descrizione": "Lampada realizzata interamente al tornio in terracotta, completa di componenti elettriche e paralume.",
       "immagini": [
         "/img/opere/dsc02145.jpg",
@@ -14,11 +14,11 @@
       "en": {}
     },
     {
-      "titolo": "Vaso etrusco ",
-      "disponibile": false,
+      "titolo": "Vaso “Irina” ",
+      "disponibile": true,
       "materiale": "Maiolica",
       "prezzo": "80€ ",
-      "descrizione": "vaso realizzato al tornio e\ndecorato.",
+      "descrizione": "Serie di vasi realizzati al tornio in terracotta con decorazioni incise. ",
       "immagini": [
         "/img/opere/dsc02151.jpg",
         "/img/opere/dsc02161.jpg",
@@ -35,6 +35,196 @@
       "immagini": [
         "/img/opere/dsc02146.jpg",
         "/img/opere/dsc02147.jpg"
+      ],
+      "en": {}
+    },
+    {
+      "titolo": "Vaso “David” ",
+      "disponibile": true,
+      "materiale": "Maiolica ",
+      "prezzo": "50 € ",
+      "descrizione": "Vaso realizzato al tornio e poi smaltato, colore blu intenso.",
+      "immagini": [
+        "/img/opere/dsc02166.jpg",
+        "/img/opere/dsc02155.jpg",
+        "/img/opere/dsc02167.jpg"
+      ],
+      "en": {}
+    },
+    {
+      "titolo": "Vaso “Massimiliano” ",
+      "disponibile": false,
+      "materiale": "Maiolica ",
+      "prezzo": "70 €",
+      "descrizione": "Vaso rosso Matt realizzato al tornio e poi smaltato.",
+      "immagini": [
+        "/img/opere/dsc02157.jpg",
+        "/img/opere/dsc02186.jpg",
+        "/img/opere/dsc02184.jpg",
+        "/img/opere/dsc02187.jpg"
+      ],
+      "en": {}
+    },
+    {
+      "titolo": "Ciotola “Conni” ",
+      "disponibile": true,
+      "materiale": "Maiolica ",
+      "prezzo": "30 €",
+      "descrizione": "Ciotola con sfumature realizzata al tornio in maiolica.",
+      "immagini": [
+        "/img/opere/dsc02188.jpg",
+        "/img/opere/dsc02190.jpg",
+        "/img/opere/dsc02159.jpg"
+      ],
+      "en": {}
+    },
+    {
+      "titolo": "Vasetto “Antonio” ",
+      "disponibile": true,
+      "materiale": "Terracotta",
+      "prezzo": "15 €",
+      "descrizione": "Vasetto con coperchio realizzato al tornio.",
+      "immagini": [
+        "/img/opere/dsc02150.jpg",
+        "/img/opere/dsc02149.jpg",
+        "/img/opere/dsc02183.jpg"
+      ],
+      "en": {}
+    },
+    {
+      "titolo": "Tazzina ",
+      "disponibile": true,
+      "materiale": "Maiolica ",
+      "prezzo": "10 € ",
+      "descrizione": "Tazzina in maiolica realizzata al tornio e poi smaltata. ",
+      "immagini": [
+        "/img/opere/dsc02064.jpg",
+        "/img/opere/dsc02244.jpg",
+        "/img/opere/dsc02210.jpg"
+      ],
+      "en": {}
+    },
+    {
+      "titolo": "Oliera “Vivola”",
+      "disponibile": true,
+      "materiale": "Maiolica",
+      "prezzo": "35 € ",
+      "descrizione": "Oliera in maiolica realizzata al tornio, smaltata e decorata. Compresa di dosatore.",
+      "immagini": [
+        "/img/opere/dsc02204.jpg",
+        "/img/opere/dsc02238.jpg"
+      ],
+      "en": {}
+    },
+    {
+      "titolo": "Oliera ",
+      "disponibile": true,
+      "materiale": "Maiolica",
+      "prezzo": "30 € ",
+      "descrizione": "Oliera in maiolica realizzata al tornio e poi smaltata. Compresa di dosatore. ",
+      "immagini": [
+        "/img/opere/dsc02228.jpg",
+        "/img/opere/dsc02206.jpg",
+        "/img/opere/dsc02207.jpg"
+      ],
+      "en": {}
+    },
+    {
+      "titolo": "Vaso bianco e blu ",
+      "disponibile": true,
+      "materiale": "Maiolica ",
+      "prezzo": "70 € ",
+      "descrizione": "Vaso in maiolica fatto al tornio, smaltato e decorato. ",
+      "immagini": [
+        "/img/opere/dsc02231.jpg",
+        "/img/opere/dsc02192.jpg",
+        "/img/opere/dsc02232.jpg"
+      ],
+      "en": {}
+    },
+    {
+      "titolo": "Vaso bianco e verde",
+      "disponibile": true,
+      "materiale": "Maiolica",
+      "prezzo": "70 €",
+      "descrizione": "Vaso in maiolica realizzato al tornio e poi smaltato. ",
+      "immagini": [
+        "/img/opere/dsc02193.jpg",
+        "/img/opere/dsc02234.jpg",
+        "/img/opere/dsc02235.jpg"
+      ],
+      "en": {}
+    },
+    {
+      "titolo": "Vaso arancione puntinato",
+      "disponibile": true,
+      "materiale": "Maiolica",
+      "prezzo": "70 € ",
+      "descrizione": "Vaso in maiolica realizzato al tornio e poi smaltato. ",
+      "immagini": [
+        "/img/opere/dsc02156-1.jpg",
+        "/img/opere/dsc02173.jpg",
+        "/img/opere/dsc02174.jpg"
+      ],
+      "en": {}
+    },
+    {
+      "titolo": "Lampada “Lucia” ",
+      "disponibile": true,
+      "materiale": "Maiolica ",
+      "prezzo": "150 € ",
+      "descrizione": "Lampada con sfumature realizzata al tornio in maiolica e poi smaltata. Completa di componenti elettriche e paralume. ",
+      "immagini": [
+        "/img/opere/dsc02142.jpeg",
+        "/img/opere/dsc02143.jpeg"
+      ],
+      "en": {}
+    },
+    {
+      "titolo": "Salsiera ",
+      "disponibile": true,
+      "materiale": "Maiolica ",
+      "prezzo": "25 € ",
+      "descrizione": "Salsiera realizzata al tornio con coperchio, smaltata e decorata. ",
+      "immagini": [
+        "/img/opere/dsc02211.jpg",
+        "/img/opere/dsc02248.jpg"
+      ],
+      "en": {}
+    },
+    {
+      "titolo": "Ciotolina ",
+      "disponibile": true,
+      "materiale": "Maiolica ",
+      "prezzo": "10 € ",
+      "descrizione": "Ciotolina realizzata al tornio e poi smaltata. ",
+      "immagini": [
+        "/img/opere/dsc02205.jpg",
+        "/img/opere/dsc02242.jpg"
+      ],
+      "en": {}
+    },
+    {
+      "titolo": "Bricco “Monica” ",
+      "disponibile": true,
+      "materiale": "Maiolica ",
+      "prezzo": "20 € ",
+      "descrizione": " Bricco con manico realizzato al tornio e poi smaltato. ",
+      "immagini": [
+        "/img/opere/dsc02224.jpg",
+        "/img/opere/dsc02212.jpg"
+      ],
+      "en": {}
+    },
+    {
+      "titolo": "Vaso con manici ",
+      "disponibile": true,
+      "materiale": "Maiolica",
+      "prezzo": "50 €",
+      "descrizione": "Vaso con manici realizzato al tornio, smaltato e decorato. ",
+      "immagini": [
+        "/img/opere/dsc02217.jpg",
+        "/img/opere/dsc02216.jpg"
       ],
       "en": {}
     }
