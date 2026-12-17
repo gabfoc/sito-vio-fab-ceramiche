@@ -52,6 +52,18 @@
       "en": {}
     },
     {
+      "titolo": "Vaso inciso",
+      "disponibile": true,
+      "materiale": "Maiolica ",
+      "prezzo": "65 € ",
+      "descrizione": "Vaso fatto al tornio con coperchio, inciso e poi smaltato. ",
+      "immagini": [
+        "/img/opere/dsc09136.jpeg",
+        "/img/opere/dsc09141.jpeg"
+      ],
+      "en": {}
+    },
+    {
       "titolo": "Vaso “Massimiliano” ",
       "disponibile": false,
       "materiale": "Maiolica ",
@@ -229,6 +241,30 @@
       "en": {}
     },
     {
+      "titolo": "Tazza con piattino bianco puntinato",
+      "disponibile": true,
+      "materiale": "Maiolica ",
+      "prezzo": "20 € ",
+      "descrizione": "Tazza con manico e piattino abbinato fatti al tornio e poi smaltati. ",
+      "immagini": [
+        "/img/opere/dsc09165.jpeg",
+        "/img/opere/dsc09167.jpeg"
+      ],
+      "en": {}
+    },
+    {
+      "titolo": "Vaso Anfora ",
+      "disponibile": true,
+      "materiale": "Maiolica ",
+      "prezzo": "65 € ",
+      "descrizione": "Vaso in maiolica fatto al tornio e poi smaltato. ",
+      "immagini": [
+        "/img/opere/dsc09145.jpeg",
+        "/img/opere/dsc09149.jpeg"
+      ],
+      "en": {}
+    },
+    {
       "titolo": "Tazza “Gabriele” ",
       "disponibile": true,
       "materiale": "Maiolica ",
@@ -275,18 +311,6 @@
       "en": {}
     },
     {
-      "titolo": "Vaso inciso",
-      "disponibile": true,
-      "materiale": "Maiolica ",
-      "prezzo": "65 € ",
-      "descrizione": "Vaso fatto al tornio con coperchio, inciso e poi smaltato. ",
-      "immagini": [
-        "/img/opere/dsc09136.jpeg",
-        "/img/opere/dsc09141.jpeg"
-      ],
-      "en": {}
-    },
-    {
       "titolo": "Tazza con piattino ",
       "disponibile": true,
       "materiale": "Maiolica ",
@@ -299,18 +323,6 @@
       "en": {}
     },
     {
-      "titolo": "Tazza con piattino bianco puntinato",
-      "disponibile": true,
-      "materiale": "Maiolica ",
-      "prezzo": "20 € ",
-      "descrizione": "Tazza con manico e piattino abbinato fatti al tornio e poi smaltati. ",
-      "immagini": [
-        "/img/opere/dsc09165.jpeg",
-        "/img/opere/dsc09167.jpeg"
-      ],
-      "en": {}
-    },
-    {
       "titolo": "Bicchiere con piattino ",
       "disponibile": true,
       "materiale": "Maiolica ",
@@ -319,18 +331,6 @@
       "immagini": [
         "/img/opere/dsc09155.jpeg",
         "/img/opere/dsc09162.jpeg"
-      ],
-      "en": {}
-    },
-    {
-      "titolo": "Vaso Anfora ",
-      "disponibile": true,
-      "materiale": "Maiolica ",
-      "prezzo": "65 € ",
-      "descrizione": "Vaso in maiolica fatto al tornio e poi smaltato. ",
-      "immagini": [
-        "/img/opere/dsc09145.jpeg",
-        "/img/opere/dsc09149.jpeg"
       ],
       "en": {}
     }
