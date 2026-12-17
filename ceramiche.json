@@ -309,6 +309,18 @@
         "/img/opere/dsc09167.jpeg"
       ],
       "en": {}
+    },
+    {
+      "titolo": "Bicchiere con piattino ",
+      "disponibile": true,
+      "materiale": "Maiolica ",
+      "prezzo": "20 €",
+      "descrizione": "Bicchiere con piattino fatto al tornio, smaltato e decorato. ",
+      "immagini": [
+        "/img/opere/dsc09155.jpeg",
+        "/img/opere/dsc09162.jpeg"
+      ],
+      "en": {}
     }
   ]
 }
