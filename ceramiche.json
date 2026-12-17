@@ -321,6 +321,18 @@
         "/img/opere/dsc09162.jpeg"
       ],
       "en": {}
+    },
+    {
+      "titolo": "Vaso Anfora ",
+      "disponibile": true,
+      "materiale": "Maiolica ",
+      "prezzo": "65 € ",
+      "descrizione": "Vaso in maiolica fatto al tornio e poi smaltato. ",
+      "immagini": [
+        "/img/opere/dsc09145.jpeg",
+        "/img/opere/dsc09149.jpeg"
+      ],
+      "en": {}
     }
   ]
 }
