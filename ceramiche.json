@@ -239,6 +239,40 @@
         "/img/opere/dsc02220.jpg"
       ],
       "en": {}
+    },
+    {
+      "titolo": "Vaso perlato ",
+      "disponibile": true,
+      "materiale": "Maiolica ",
+      "prezzo": "40 € ",
+      "descrizione": "Vaso realizzato al tornio in maiolica e poi smaltato. ",
+      "immagini": [
+        "/img/opere/img-0110.jpeg",
+        "/img/opere/img-0111.png"
+      ],
+      "en": {}
+    },
+    {
+      "titolo": "Ciotola crema puntinata ",
+      "disponibile": true,
+      "materiale": "Maiolica ",
+      "prezzo": "20 € ",
+      "descrizione": "Ciotola in maiolica fatta al tornio e poi smaltata. ",
+      "immagini": [
+        "/img/opere/dsc02213.jpg"
+      ],
+      "en": {}
+    },
+    {
+      "titolo": "Ciotola marrone sfumata ",
+      "disponibile": true,
+      "materiale": "Maiolica ",
+      "prezzo": "20 € ",
+      "descrizione": "Ciotola in maiolica fatta al tornio e poi smaltata. ",
+      "immagini": [
+        "/img/opere/dsc02160.jpg"
+      ],
+      "en": {}
     }
   ]
 }
