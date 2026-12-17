@@ -227,6 +227,18 @@
         "/img/opere/dsc02216.jpg"
       ],
       "en": {}
+    },
+    {
+      "titolo": "Tazza “Gabriele” ",
+      "disponibile": true,
+      "materiale": "Maiolica ",
+      "prezzo": "20 € ",
+      "descrizione": "Tazza con manico realizzata al tornio, smaltata e decorata. ",
+      "immagini": [
+        "/img/opere/dsc02202.jpg",
+        "/img/opere/dsc02220.jpg"
+      ],
+      "en": {}
     }
   ]
 }
